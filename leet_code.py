@@ -21,7 +21,7 @@ def quick_sort(arr):
 def max_number_substring(s: str) -> str:  # 寻找字符串中的最大连续数字子串
     max_str = ""
     cur = ""
-    for ch in s + "\0":          # 末尾加一个非数字哨兵
+    for ch in s + "\0":          # 末尾加一个非数字哨兵 任何非数字字符都能当哨兵
         if ch.isdigit():
             cur += ch
         elif cur:                # 只有一段真正结束时才结算
